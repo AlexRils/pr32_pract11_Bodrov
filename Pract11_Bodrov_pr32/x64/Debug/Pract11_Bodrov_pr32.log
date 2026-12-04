@@ -1,0 +1,3 @@
+﻿  Pract11_Bodrov_pr32.cpp
+C:\Users\User\ProjectC++\Pract11_Bodrov_pr32\Pract11_Bodrov_pr32\Pract11_Bodrov_pr32.cpp(76,19): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Pract11_Bodrov_pr32.vcxproj -> C:\Users\User\ProjectC++\Pract11_Bodrov_pr32\x64\Debug\Pract11_Bodrov_pr32.exe
